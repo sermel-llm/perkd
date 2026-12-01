@@ -33,6 +33,8 @@
    ```
 6. Установите каждый модуль по инструкции из его репозитория (обычно `cp .env.example .env && docker compose up -d`). Caddy сам получит сертификаты.
 
+Подробная инструкция с нуля — подготовка сервера, SSH, DNS, секреты и проверка — в [perkd-prices/docs/install.md](https://github.com/sermel-llm/perkd-prices/blob/main/docs/install.md).
+
 ## Как добавить модуль
 
 1. Добавьте переменную домена в `.env.example` и `.env`, например `NOTES_DOMAIN=notes.example.com`.
