@@ -8,7 +8,7 @@
 
 Этот репозиторий — общая инфраструктура: обратный прокси Caddy с автоматическим HTTPS для поддоменов всех модулей и общая Docker-сеть `web`. Позже здесь появятся общий вход, стартовая страница и установщик.
 
-Правила, которым следует каждый модуль: [docs/module-contract.md](docs/module-contract.md).
+Правила, которым следует каждый модуль: [docs/module-contract.md](docs/module-contract.md). Новый модуль начинается с ТЗ по шаблону [docs/module-spec-template.md](docs/module-spec-template.md).
 
 ## Установка на VPS
 
