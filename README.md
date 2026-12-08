@@ -4,7 +4,7 @@
 
 - **Один пользователь = один VPS = один аккаунт Claude.** Данные принадлежат вам и живут на вашем сервере.
 - Каждая сфера жизни — отдельный **модуль**: свой сервис, свой публичный репозиторий, своя база SQLite.
-- Первый модуль — [**perkd-prices**](https://github.com/sermel-llm/perkd-prices) (отслеживание цен).
+- Первый модуль — [**price-tracker**](https://github.com/sermel-llm/price-tracker) (отслеживание цен).
 
 Этот репозиторий — общая инфраструктура: обратный прокси Caddy с автоматическим HTTPS для поддоменов всех модулей и общая Docker-сеть `web`. Позже здесь появятся общий вход, стартовая страница и установщик.
 
@@ -33,7 +33,7 @@
    ```
 6. Установите каждый модуль по инструкции из его репозитория (обычно `cp .env.example .env && docker compose up -d`). Caddy сам получит сертификаты.
 
-Подробная инструкция с нуля — подготовка сервера, SSH, DNS, секреты и проверка — в [perkd-prices/docs/install.md](https://github.com/sermel-llm/perkd-prices/blob/main/docs/install.md).
+Подробная инструкция с нуля — подготовка сервера, SSH, DNS, секреты и проверка — в [price-tracker/docs/install.md](https://github.com/sermel-llm/price-tracker/blob/main/docs/install.md).
 
 ## Как добавить модуль
 

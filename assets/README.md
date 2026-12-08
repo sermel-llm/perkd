@@ -12,4 +12,4 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 ```
 
-Пока нет общего пакета `perkd-ui`, модули кладут копию в свой `static/`. Образец — perkd-prices.
+Пока нет общего пакета `perkd-ui`, модули кладут копию в свой `static/`. Образец — price-tracker.
