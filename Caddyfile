@@ -13,8 +13,8 @@
 	}
 }
 
-# Модуль prices (perkd-prices)
+# Модуль prices (price-tracker)
 {$PRICES_DOMAIN} {
 	import common
-	reverse_proxy perkd-prices:8000
+	reverse_proxy price-tracker:8000
 }
