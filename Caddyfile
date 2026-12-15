@@ -18,3 +18,11 @@
 	import common
 	reverse_proxy price-tracker:8000
 }
+
+# Модуль health (сфера «Здоровье»: lab-tracker и др.)
+{$HEALTH_DOMAIN} {
+	import common
+	# Медицинские данные: страницы не индексируются поисковиками
+	header X-Robots-Tag "noindex, nofollow"
+	reverse_proxy health:8000
+}
