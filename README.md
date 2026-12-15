@@ -57,7 +57,7 @@
      web:
        external: true
    ```
-4. Создайте A-запись DNS и перезапустите Caddy: `docker compose restart caddy`.
+4. Создайте A-запись DNS и пересоздайте Caddy: `docker compose up -d` (не `restart`: он не перечитывает `.env`).
 
 ## Лицензия
 
